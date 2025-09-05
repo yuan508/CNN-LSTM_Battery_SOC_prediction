@@ -193,4 +193,5 @@ python scripts/test.py --data data/chargedata.xlsx --weights model/best_model_we
 
 # 许可证
 
+MIT License
 ---
